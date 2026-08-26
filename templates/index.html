@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Password Strength Checker 🔐</h1>
+        <p>Enter a password to check how strong it is.</p>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter your password"
+        >
+
+        <button id="togglePassword">Show</button>
+
+        <div class="strength-bar">
+            <div id="strength"></div>
+        </div>
+
+        <h2 id="result">Password strength will appear here</h2>
+
+        <div class="requirements">
+            <p id="length">❌ At least 8 characters</p>
+            <p id="uppercase">❌ At least one uppercase letter</p>
+            <p id="lowercase">❌ At least one lowercase letter</p>
+            <p id="number">❌ At least one number</p>
+            <p id="special">❌ At least one special character</p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
